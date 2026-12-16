@@ -22,37 +22,41 @@
 
 <a name="es"></a>
 <h1>Política de Privacidad — GameTrophies</h1>
-<p><em>Última actualización: 20/09/2026</em></p>
+<p><em>Última actualización: 16/12/2026</em></p>
 
-<p>GameTrophies ("la aplicación") es una aplicación no oficial que permite consultar el progreso de trofeos de PlayStation Network (PSN) del usuario. Esta política explica qué datos se recogen, cómo se usan y qué control tiene el usuario sobre ellos.</p>
+<p>GameTrophies ("la aplicación") es una aplicación no oficial que permite consultar el progreso de trofeos de PlayStation Network (PSN) y de logros de Xbox y Steam del usuario. Esta política explica qué datos se recogen, cómo se usan y qué control tiene el usuario sobre ellos.</p>
 
 <h2>1. Quién trata los datos</h2>
-<p>GameTrophies no dispone de servidores propios. La aplicación se comunica directamente entre el dispositivo del usuario y los servidores de Sony Interactive Entertainment (PlayStation Network) y con la red publicitaria Google AdMob. El desarrollador de GameTrophies no aloja, almacena ni tiene acceso a ninguna base de datos con información de los usuarios.</p>
+<p>GameTrophies no dispone de servidores propios. La aplicación se comunica directamente entre el dispositivo del usuario y los servidores de Sony Interactive Entertainment (PlayStation Network), con los de Microsoft (cuenta de Microsoft y Xbox Live) si conectas una cuenta de Xbox, con los de Valve (Steam) si conectas una cuenta de Steam, y con la red publicitaria Google AdMob. El desarrollador de GameTrophies no aloja, almacena ni tiene acceso a ninguna base de datos con información de los usuarios.</p>
 
 <h2>2. Datos que se recogen y cómo se usan</h2>
 <ul>
   <li><strong>Datos de tu cuenta PSN</strong>: al iniciar sesión (a través del formulario oficial de Sony, nunca introduces tu contraseña dentro de la app), la aplicación obtiene tokens de acceso que permiten leer tu perfil público (Online ID, avatar, nivel de trofeos) y tus datos de trofeos y juegos. Estos datos se guardan únicamente en el almacenamiento local y cifrado de tu propio dispositivo (EncryptedSharedPreferences y una base de datos local), con el fin de mostrarte tu progreso y evitar peticiones repetidas a los servidores de Sony.</li>
+  <li><strong>Datos de tu cuenta de Xbox (opcional)</strong>: si conectas una cuenta de Xbox, el inicio de sesión ocurre en la página oficial de Microsoft (nunca introduces tu contraseña dentro de la app). La aplicación recibe un token de acceso de Microsoft, con permiso solo para Xbox Live, que le permite leer tu identificador de Xbox (XUID), tu gamertag, tu gamerscore, tu avatar y tus juegos y logros. Igual que con PSN, estos datos se guardan únicamente en el almacenamiento local y cifrado de tu dispositivo.</li>
+  <li><strong>Datos de tu cuenta de Steam (opcional)</strong>: si conectas una cuenta de Steam, el inicio de sesión ocurre en la página oficial de Steam mediante OpenID (nunca introduces tu contraseña dentro de la app) y la aplicación solo recibe tu identificador público de Steam (SteamID). Para leer tus juegos y logros, Steam exige una clave de la Web API que creas tú mismo en tu cuenta de Steam y pegas en la aplicación; la clave se guarda únicamente en el almacenamiento local y cifrado de tu dispositivo y solo se envía a los servidores de Steam (api.steampowered.com) para pedir tus datos. Con ella la aplicación lee tu nombre de perfil, tu avatar, tus juegos, el tiempo jugado y tus logros. Estos datos se guardan únicamente en tu dispositivo. Steam solo los devuelve si has puesto los «Detalles de juego» de tu perfil como públicos.</li>
   <li><strong>Identificador de publicidad (Advertising ID)</strong>: la aplicación muestra anuncios a través de Google AdMob. AdMob puede usar el identificador de publicidad de tu dispositivo para mostrar y medir anuncios. Consulta la <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidad de Google</a> para más información sobre cómo Google trata estos datos.</li>
 </ul>
 
 <h2>3. Qué NO hace la aplicación</h2>
 <ul>
-  <li>No recogemos tu contraseña de PSN (el inicio de sesión ocurre en un formulario oficial de Sony).</li>
+  <li>No recogemos tu contraseña de PSN, ni la de tu cuenta de Microsoft, ni la de Steam (el inicio de sesión ocurre en los formularios oficiales de Sony, de Microsoft y de Steam).</li>
   <li>No enviamos tus datos a ningún servidor propio del desarrollador — no existe tal servidor.</li>
-  <li>No compartimos tus datos de PSN con terceros, salvo lo estrictamente necesario para el funcionamiento de la publicidad (AdMob), según se describe arriba.</li>
+  <li>No compartimos tus datos de PSN, de Xbox ni de Steam con terceros, salvo lo estrictamente necesario para el funcionamiento de la publicidad (AdMob), según se describe arriba.</li>
 </ul>
 
 <h2>4. Cómo eliminar tus datos</h2>
 <p>Como GameTrophies no almacena tus datos en ningún servidor, la eliminación de datos se realiza directamente en tu dispositivo:</p>
 <ul>
-  <li><strong>Cerrar sesión</strong>: elimina los tokens de acceso guardados en tu dispositivo. Disponible en Ajustes → Cerrar sesión.</li>
+  <li><strong>Cerrar sesión</strong>: elimina los tokens de acceso guardados en tu dispositivo. Disponible en Ajustes → Cerrar sesión (también desconecta Xbox y Steam).</li>
+  <li><strong>Desconectar Xbox</strong>: elimina el token de Microsoft, los datos de Xbox guardados y la sesión de Microsoft del navegador interno, sin tocar tu cuenta de PSN. Disponible en Ajustes → Cuenta de Xbox.</li>
+  <li><strong>Desconectar Steam</strong>: elimina tu identificador de Steam, tu clave de la Web API, los datos de Steam guardados y la sesión de Steam del navegador interno, sin tocar tus cuentas de PSN ni de Xbox. Disponible en Ajustes → Cuenta de Steam. Puedes además revocar la clave en tu cuenta de Steam (steamcommunity.com/dev/apikey).</li>
   <li><strong>Borrar caché</strong>: elimina todos los datos de juegos y trofeos guardados localmente (progreso, carátulas, estadísticas). Disponible en Ajustes → Borrar caché.</li>
   <li><strong>Desinstalar la aplicación</strong>: elimina cualquier resto de datos locales de forma definitiva.</li>
 </ul>
 <p>Para instrucciones detalladas paso a paso, consulta la <a href="account-deletion.html">página de eliminación de cuenta y datos</a>.</p>
 
 <h2>5. Menores de edad</h2>
-<p>GameTrophies no está dirigida a menores de 16 años. El acceso a la aplicación requiere una cuenta de PlayStation Network, cuya gestión de edad mínima corresponde a Sony Interactive Entertainment según sus propias condiciones de servicio.</p>
+<p>GameTrophies no está dirigida a menores de 16 años. El acceso a la aplicación requiere una cuenta de PlayStation Network, de Microsoft o de Steam, cuya gestión de edad mínima corresponde a Sony Interactive Entertainment, a Microsoft y a Valve según sus propias condiciones de servicio. Las cuentas infantiles de Microsoft no se pueden conectar.</p>
 
 <h2>6. Cambios en esta política</h2>
 <p>Esta política puede actualizarse. La fecha de la última actualización aparece al principio de este documento.</p>
@@ -64,37 +68,41 @@
 
 <a name="en"></a>
 <h1>Privacy Policy — GameTrophies</h1>
-<p><em>Last updated: 20/09/2026</em></p>
+<p><em>Last updated: 16/12/2026</em></p>
 
-<p>GameTrophies ("the app") is an unofficial application that lets users track their PlayStation Network (PSN) trophy progress. This policy explains what data is collected, how it is used, and what control users have over it.</p>
+<p>GameTrophies ("the app") is an unofficial application that lets users track their PlayStation Network (PSN) trophy progress and Xbox and Steam achievement progress. This policy explains what data is collected, how it is used, and what control users have over it.</p>
 
 <h2>1. Who processes the data</h2>
-<p>GameTrophies has no servers of its own. The app communicates directly between the user's device and Sony Interactive Entertainment's servers (PlayStation Network), as well as with the Google AdMob advertising network. The GameTrophies developer does not host, store, or have access to any database containing user information.</p>
+<p>GameTrophies has no servers of its own. The app communicates directly between the user's device and Sony Interactive Entertainment's servers (PlayStation Network), Microsoft's servers (Microsoft account and Xbox Live) if you connect an Xbox account, Valve's servers (Steam) if you connect a Steam account, as well as with the Google AdMob advertising network. The GameTrophies developer does not host, store, or have access to any database containing user information.</p>
 
 <h2>2. Data collected and how it is used</h2>
 <ul>
   <li><strong>PSN account data</strong>: when signing in (through Sony's official login form — you never enter your password inside the app), the app obtains access tokens that allow it to read your public profile (Online ID, avatar, trophy level) and your trophy and game data. This data is stored only in your own device's encrypted local storage (EncryptedSharedPreferences and a local database), to show you your progress and avoid repeated requests to Sony's servers.</li>
+  <li><strong>Xbox account data (optional)</strong>: if you connect an Xbox account, sign-in happens on Microsoft's official page (you never enter your password inside the app). The app receives a Microsoft access token, limited to Xbox Live, that allows it to read your Xbox user ID (XUID), gamertag, gamerscore, avatar, and your games and achievements. As with PSN, this data is stored only in your device's encrypted local storage.</li>
+  <li><strong>Steam account data (optional)</strong>: if you connect a Steam account, sign-in happens on Steam's official page through OpenID (you never enter your password inside the app) and the app only receives your public Steam ID. To read your games and achievements, Steam requires a Web API key that you create yourself in your Steam account and paste into the app; the key is stored only in your device's encrypted local storage and is sent only to Steam's servers (api.steampowered.com) to request your data. With it the app reads your profile name, avatar, games, play time and achievements. This data is stored only on your device. Steam only returns it if your profile's "Game details" are set to public.</li>
   <li><strong>Advertising ID</strong>: the app displays ads through Google AdMob. AdMob may use your device's advertising identifier to serve and measure ads. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> for details on how Google handles this data.</li>
 </ul>
 
 <h2>3. What the app does NOT do</h2>
 <ul>
-  <li>We do not collect your PSN password (sign-in happens on an official Sony form).</li>
+  <li>We do not collect your PSN, Microsoft or Steam password (sign-in happens on Sony's, Microsoft's and Steam's official forms).</li>
   <li>We do not send your data to any server owned by the developer — no such server exists.</li>
-  <li>We do not share your PSN data with third parties, except as strictly necessary for advertising (AdMob), as described above.</li>
+  <li>We do not share your PSN, Xbox or Steam data with third parties, except as strictly necessary for advertising (AdMob), as described above.</li>
 </ul>
 
 <h2>4. How to delete your data</h2>
 <p>Since GameTrophies does not store your data on any server, data deletion happens directly on your device:</p>
 <ul>
-  <li><strong>Sign out</strong>: removes the access tokens stored on your device. Available in Settings → Sign out.</li>
+  <li><strong>Sign out</strong>: removes the access tokens stored on your device. Available in Settings → Sign out (this also disconnects Xbox and Steam).</li>
+  <li><strong>Disconnect Xbox</strong>: removes the Microsoft token, the stored Xbox data and the Microsoft session in the in-app browser, without affecting your PSN account. Available in Settings → Xbox account.</li>
+  <li><strong>Disconnect Steam</strong>: removes your Steam ID, your Web API key, the stored Steam data and the Steam session in the in-app browser, without affecting your PSN or Xbox accounts. Available in Settings → Steam account. You can also revoke the key in your Steam account (steamcommunity.com/dev/apikey).</li>
   <li><strong>Clear cache</strong>: removes all locally stored game and trophy data (progress, cover art, stats). Available in Settings → Clear cache.</li>
   <li><strong>Uninstall the app</strong>: permanently removes any remaining local data.</li>
 </ul>
 <p>For detailed step-by-step instructions, see the <a href="account-deletion.html">account and data deletion page</a>.</p>
 
 <h2>5. Children</h2>
-<p>GameTrophies is not directed at children under 16. Access to the app requires a PlayStation Network account, and minimum age requirements for such accounts are governed by Sony Interactive Entertainment's own terms of service.</p>
+<p>GameTrophies is not directed at children under 16. Access to the app requires a PlayStation Network, Microsoft or Steam account, and minimum age requirements for such accounts are governed by Sony Interactive Entertainment's, Microsoft's and Valve's own terms of service. Microsoft child accounts cannot be connected.</p>
 
 <h2>6. Changes to this policy</h2>
 <p>This policy may be updated from time to time. The date of the last update appears at the top of this document.</p>
@@ -103,8 +111,8 @@
 <p>For any questions about this policy or your data, contact: <strong>contactgametrophies@gmail.com</strong></p>
 
 <footer>
-  GameTrophies — Aplicación no oficial. No afiliada a Sony Interactive Entertainment.<br>
-  GameTrophies — Unofficial application. Not affiliated with Sony Interactive Entertainment.
+  GameTrophies — Aplicación no oficial. No afiliada a Sony Interactive Entertainment, a Microsoft ni a Valve.<br>
+  GameTrophies — Unofficial application. Not affiliated with Sony Interactive Entertainment, Microsoft or Valve.
 </footer>
 
 </body>
