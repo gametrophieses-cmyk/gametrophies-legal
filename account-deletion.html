@@ -23,7 +23,7 @@
 <a name="es"></a>
 <h1>Eliminar cuenta y datos — GameTrophies</h1>
 
-<p>GameTrophies (<strong>com.gametrophies.app</strong>) no dispone de servidores propios ni de un sistema de cuentas propio. Tu identidad dentro de la app es tu propia cuenta de PlayStation Network (PSN), gestionada por Sony Interactive Entertainment. GameTrophies solo guarda una copia local, cifrada, en tu dispositivo, de los tokens de acceso y de tus datos de trofeos, con el único fin de mostrártelos sin tener que pedirlos constantemente a los servidores de Sony.</p>
+<p>GameTrophies (<strong>com.gametrophies.app</strong>) no dispone de servidores propios ni de un sistema de cuentas propio. Tu identidad dentro de la app es tu propia cuenta de PlayStation Network (PSN), de Xbox (Microsoft) o de Steam (Valve), gestionadas por esas empresas. GameTrophies solo guarda una copia local, cifrada, en tu dispositivo, de los tokens de acceso (y, en Steam, de la clave de la Web API que tú pegas) y de tus datos de trofeos y logros, con el único fin de mostrártelos sin tener que pedirlos constantemente a los servidores de Sony.</p>
 
 <p>Por eso, la eliminación de tus datos se hace directamente desde tu propio dispositivo, sin necesidad de ningún trámite adicional con el desarrollador.</p>
 
@@ -35,7 +35,9 @@
     <li>Ve a <strong>Ajustes</strong>.</li>
     <li>Pulsa <strong>Cerrar sesión</strong>.</li>
   </ol>
-  <p>Esto elimina de tu dispositivo los tokens que permiten a la app acceder a tu cuenta de PSN. Tendrás que volver a iniciar sesión para usar la app de nuevo.</p>
+  <p>Esto elimina de tu dispositivo los tokens que permiten a la app acceder a tus cuentas de PSN, Xbox y Steam, la clave de Steam y los datos guardados de Xbox y Steam. Tendrás que volver a iniciar sesión para usar la app de nuevo.</p>
+
+  <p><strong>Opción A bis — Desconectar solo una cuenta:</strong> en <strong>Ajustes</strong>, pulsa <strong>Cuenta de PlayStation</strong>, <strong>Cuenta de Xbox</strong> o <strong>Cuenta de Steam</strong> y elige <strong>Desconectar</strong>. Se eliminan solo los tokens, la clave (Steam) y los datos guardados de esa plataforma, sin tocar las demás. También puedes revocar la clave de la Web API de Steam desde <a href="https://steamcommunity.com/dev/apikey" target="_blank">la página de Steam</a>.</p>
 
   <p><strong>Opción B — Borrar caché (elimina tus datos de juegos y trofeos guardados):</strong></p>
   <ol>
@@ -43,17 +45,17 @@
     <li>Ve a <strong>Ajustes</strong>.</li>
     <li>Pulsa <strong>Borrar caché</strong>.</li>
   </ol>
-  <p>Esto elimina de tu dispositivo el progreso de trofeos, carátulas y estadísticas que la app había guardado localmente. La próxima vez que abras la app, estos datos se volverán a descargar desde los servidores de Sony.</p>
+  <p>Esto elimina de tu dispositivo el progreso de trofeos, carátulas y estadísticas que la app había guardado localmente. La próxima vez que abras la app, estos datos se volverán a descargar desde los servidores de Sony, Microsoft o Valve.</p>
 
   <p><strong>Opción C — Desinstalar la aplicación (elimina absolutamente todo):</strong></p>
   <p>Desinstalar GameTrophies desde tu dispositivo Android elimina de forma permanente cualquier dato local restante, incluyendo tokens de acceso y caché.</p>
 </div>
 
 <h2>Datos que se conservan y por cuánto tiempo</h2>
-<p>Ninguno. GameTrophies no tiene servidores propios, por lo que no existe ninguna copia de tus datos fuera de tu dispositivo, más allá de lo que ya gestiona Sony Interactive Entertainment como responsable de tu cuenta de PlayStation Network (sobre lo cual GameTrophies no tiene ningún control ni acceso adicional).</p>
+<p>Ninguno. GameTrophies no tiene servidores propios, por lo que no existe ninguna copia de tus datos fuera de tu dispositivo, más allá de lo que ya gestionan Sony Interactive Entertainment, Microsoft y Valve como responsables de tus cuentas (sobre lo cual GameTrophies no tiene ningún control ni acceso adicional).</p>
 
-<h2>Eliminar tu cuenta de PlayStation Network</h2>
-<p>GameTrophies no puede eliminar tu cuenta de PSN, ya que no es la propietaria de dicha cuenta. Si deseas eliminar tu cuenta de PlayStation Network por completo, debes solicitarlo directamente a Sony Interactive Entertainment a través de <a href="https://www.playstation.com/support/" target="_blank">su servicio de soporte oficial</a>.</p>
+<h2>Eliminar tu cuenta de PlayStation Network, Xbox o Steam</h2>
+<p>GameTrophies no puede eliminar tu cuenta de PSN, ya que no es la propietaria de dicha cuenta. Si deseas eliminar tu cuenta de PlayStation Network por completo, debes solicitarlo directamente a Sony Interactive Entertainment a través de <a href="https://www.playstation.com/support/" target="_blank">su servicio de soporte oficial</a>; lo mismo con Microsoft (Xbox) y Valve (Steam), en sus propios servicios de soporte.</p>
 
 <h2>Contacto</h2>
 <p>Si tienes cualquier duda sobre este proceso, escribe a: <strong>contactgametrophies@gmail.com</strong></p>
@@ -63,7 +65,7 @@
 <a name="en"></a>
 <h1>Delete account and data — GameTrophies</h1>
 
-<p>GameTrophies (<strong>com.gametrophies.app</strong>) has no servers of its own and no proprietary account system. Your identity within the app is your own PlayStation Network (PSN) account, managed by Sony Interactive Entertainment. GameTrophies only keeps a local, encrypted copy on your device of your access tokens and trophy data, solely to display them to you without constantly requesting them from Sony's servers.</p>
+<p>GameTrophies (<strong>com.gametrophies.app</strong>) has no servers of its own and no proprietary account system. Your identity within the app is your own PlayStation Network (PSN), Xbox (Microsoft) or Steam (Valve) account, managed by those companies. GameTrophies only keeps a local, encrypted copy on your device of your access tokens (and, for Steam, the Web API key you paste) and of your trophy and achievement data, solely to display them to you without constantly requesting them from Sony's servers.</p>
 
 <p>Because of this, deleting your data is done directly on your own device, with no additional steps required from the developer.</p>
 
@@ -75,7 +77,9 @@
     <li>Go to <strong>Settings</strong>.</li>
     <li>Tap <strong>Sign out</strong>.</li>
   </ol>
-  <p>This removes the tokens that allow the app to access your PSN account from your device. You'll need to sign in again to use the app.</p>
+  <p>This removes the tokens that allow the app to access your PSN, Xbox and Steam accounts, the Steam key, and the stored Xbox and Steam data from your device. You'll need to sign in again to use the app.</p>
+
+  <p><strong>Option A bis — Disconnect a single account:</strong> in <strong>Settings</strong>, tap <strong>PlayStation account</strong>, <strong>Xbox account</strong> or <strong>Steam account</strong> and choose <strong>Disconnect</strong>. Only that platform's tokens, key (Steam) and stored data are removed; the others are untouched. You can also revoke your Steam Web API key on <a href="https://steamcommunity.com/dev/apikey" target="_blank">Steam's page</a>.</p>
 
   <p><strong>Option B — Clear cache (removes your stored game and trophy data):</strong></p>
   <ol>
@@ -83,17 +87,17 @@
     <li>Go to <strong>Settings</strong>.</li>
     <li>Tap <strong>Clear cache</strong>.</li>
   </ol>
-  <p>This removes the trophy progress, cover art, and stats the app had stored locally. The next time you open the app, this data will be re-downloaded from Sony's servers.</p>
+  <p>This removes the trophy progress, cover art, and stats the app had stored locally. The next time you open the app, this data will be re-downloaded from Sony's, Microsoft's or Valve's servers.</p>
 
   <p><strong>Option C — Uninstall the app (removes absolutely everything):</strong></p>
   <p>Uninstalling GameTrophies from your Android device permanently removes any remaining local data, including access tokens and cache.</p>
 </div>
 
 <h2>Data retained, and for how long</h2>
-<p>None. GameTrophies has no servers of its own, so there is no copy of your data outside your device, beyond what Sony Interactive Entertainment already manages as the owner of your PlayStation Network account (over which GameTrophies has no additional control or access).</p>
+<p>None. GameTrophies has no servers of its own, so there is no copy of your data outside your device, beyond what Sony Interactive Entertainment, Microsoft and Valve already manage as the owners of your accounts (over which GameTrophies has no additional control or access).</p>
 
-<h2>Deleting your PlayStation Network account</h2>
-<p>GameTrophies cannot delete your PSN account, as it does not own that account. If you wish to delete your PlayStation Network account entirely, you must request this directly from Sony Interactive Entertainment through <a href="https://www.playstation.com/support/" target="_blank">their official support service</a>.</p>
+<h2>Deleting your PlayStation Network, Xbox or Steam account</h2>
+<p>GameTrophies cannot delete your PSN account, as it does not own that account. If you wish to delete your PlayStation Network account entirely, you must request this directly from Sony Interactive Entertainment through <a href="https://www.playstation.com/support/" target="_blank">their official support service</a>; the same applies to Microsoft (Xbox) and Valve (Steam), through their own support services.</p>
 
 <h2>Contact</h2>
 <p>If you have any questions about this process, contact: <strong>contactgametrophies@gmail.com</strong></p>
