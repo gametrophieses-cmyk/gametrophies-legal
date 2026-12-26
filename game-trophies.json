@@ -4237,6 +4237,13 @@
 "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR31606_00/f813e350-6c7b-49eb-a72b-ba69dba25210.png"
 },
 {
+"id": "NPWR17353_00",
+"name": "SpongeBob SquarePants: Battle for Bikini Bottom: Rehydrated",
+"platform": "PS4",
+"service": "trophy",
+"icon": "https://image.api.playstation.com/trophy/np/NPWR17353_00_009F8C81B85852D16116481DD0899B88990D8D9CE6/8E7339C1E83979A1D355244EDCC556B07C4FA347.PNG"
+},
+{
 "id": "NPWR15891_00",
 "name": "Spyro 2: Ripto's Rage!",
 "platform": "PS4",
