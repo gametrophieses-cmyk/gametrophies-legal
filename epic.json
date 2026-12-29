@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "queries": {
+    "profile": "ff954147a23d38a0e5b050962d442099487da001a0ab4b10ccbec8ac49755b3c",
+    "games": "47d0391fa5ec42d829e4a03f399cb586a29cf3cebd940cc4747aed0192c61114",
+    "playerAchievements": "70ff714976f88a85aafa3cb5abb9909d52e12a3ff585d7b49550d2493a528fb0",
+    "achievements": "9284d2fe200e351d1496feda728db23bb52bfd379b236fc3ceca746c1f1b33f2"
+  }
+}
